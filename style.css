@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+    background-color: #121214;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    
+}
+
+header {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #1a1a1e;
+    border-bottom: 1px solid #29292e;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #c0639c;
+}
+
+section {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+#home {
+    text-align: center;
+    gap: 10px; 
+}
+
+#home h3 {
+    font-size: 1.5rem;
+    max-width: 600px;
+    font-weight: 400;
+}
+
+#cta-btn { 
+    background-color: #c0639c;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s; 
+}
+
+#cta-btn:hover {
+    background-color: #a85285; 
+    transform: translateY(-2px); 
+}
+
+.form-container {
+    background-color: #1a1a1e;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+    border: 1px solid #29292e;
+}
+
+.form-container div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-container label {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: #a8a8b3;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container textarea {
+    background-color: #121214;
+    color: white;
+    border: 1px solid #29292e;
+    padding: 12px;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-container input:focus,
+.form-container textarea:focus {
+    border-color: #c0639c; 
+}
+
+.form-container textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-container input[readonly] {
+    background-color: #202024;
+    color: #7c7c8a;
+    cursor: not-allowed; 
+}
+
+.btn-enviar {
+    width: 100%;
+    background-color: transparent;
+    color: #c0639c;
+    border: 2px solid #c0639c;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #c0639c;
+    color: white;
+}
+
+footer { 
+    padding: 30px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #7c7c8a;
+    border-top: 1px solid #29292e;
+}
